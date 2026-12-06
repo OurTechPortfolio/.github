@@ -1,6 +1,4 @@
-&#x20;\<p align="center">
-&#x20; \<img src="images/header.png" width="100%" alt="OurTechPortfolio"/>
-\</p>
+![OurTechPortfolio](images/header.png)
 
 # Welcome to OurTechPortfolio!
 
@@ -42,7 +40,9 @@ A selection of our academic and personal projects, reflecting our technical inte
 
 ## Meet the Team
 
-\<table>   \<tr>     \<td align="center">       \<strong>Raghad Alotaibi\</strong>       \<br/>       \<sub>Information Technology Graduate\</sub>     \</td>     \<td align="center">       \<strong>Hadeel Alweldi\</strong>       \<br/>       \<sub>Information Technology Graduate\</sub>     \</td>   \</tr> \</table>
+| Raghad Alotaibi | Hadeel Alweldi |
+|:---:|:---:|
+
 
 ## Our Approach
 
@@ -62,5 +62,3 @@ We are always happy to connect, exchange ideas, and discuss our projects and tec
 **GitHub Organization:** [OurTechPortfolio](https://github.com/OurTechPortfolio)
 
 ---
-
-\<p align="center">   \<sub>Built with curiosity, collaboration, and a passion for technology.\</sub> \</p>
